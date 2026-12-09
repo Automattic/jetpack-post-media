@@ -5,13 +5,14 @@
 	"license": "GPL-2.0-or-later",
 	"require": {
 		"php": ">=7.4",
-		"automattic/block-delimiter": "^0.4.3",
-		"automattic/jetpack-connection": "^9.20.2-alpha",
+		"automattic/block-delimiter": "^0.4.4",
+		"automattic/jetpack-connection": "^9.21.1-alpha",
 		"automattic/jetpack-image-cdn": "^0.8.7"
 	},
 	"require-dev": {
 		"yoast/phpunit-polyfills": "^4.0.0",
-		"automattic/phpunit-select-config": "^1.0.12"
+		"automattic/phpunit-select-config": "^1.0.12",
+		"automattic/jetpack-seo": "^0.16.0-alpha"
 	},
 	"autoload": {
 		"classmap": [
